@@ -28,3 +28,7 @@ First ICP
 
  
 ![](https://github.com/MaryamAlbakhiet/WebMobile-2020Spring/blob/master/2020Spring-Mobile/Mobile_Lab/2020-01-25-14-15-30.png)
+
+6.Fork any existing repository (Ex: https://github.com/angular/angular)
+
+![](https://github.com/MaryamAlbakhiet/WebMobile-2020Spring/blob/master/2020Spring-Mobile/Mobile_Lab/2020-01-25-14-18-02.png)
